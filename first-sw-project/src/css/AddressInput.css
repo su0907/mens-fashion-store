@@ -1,0 +1,94 @@
+.address-input-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* 세로 중앙 정렬 */
+    align-items: center; /* 가로 중앙 정렬 */
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto; /* 중앙 정렬 */
+    gap: 10px; /* 각 입력 필드 간 간격 */
+  }
+  
+  /* 이름 입력 필드 */
+  .name-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  /* 전화번호 입력 필드 */
+  .phone-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  /* 우편번호와 검색 버튼 */
+  .address-row {
+    display: flex;
+    justify-content: space-between; /* 버튼과 입력 필드 간격 유지 */
+    gap: 10px; /* 입력 필드와 버튼 간격 */
+    width: 100%;
+  }
+  
+  .address-postcode {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .address-search-button {
+    width: 35%;
+    padding: 8px;
+    color: white;
+    background-color: #333;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .address-search-button:hover {
+    background-color: #5593ff;
+  }
+  
+  /* 도로명주소, 지번주소, 상세주소 필드 */
+  .address-road {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .address-jibun {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .address-detail {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  /* 결제하기 버튼 */
+  .submit-button {
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background-color: #333;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .submit-button:hover {
+    background-color: #5593ff;
+  }

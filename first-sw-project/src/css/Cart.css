@@ -1,0 +1,136 @@
+/* 장바구니 스타일 */
+.cart-container {
+    padding: 30px;
+    background-color: #fafafa;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cart-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .cart-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .cart-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .cart-item img {
+    width: 120px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 8px;
+  }
+  
+  .cart-item-details {
+    flex-grow: 1;
+  }
+  
+  .cart-item-details h3 {
+    font-size: 18px;
+    color: #555;
+    margin: 0;
+  }
+  
+  .cart-item-price {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    margin-top: 5px;
+  }
+  
+  .quantity-control {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .quantity-control button {
+    padding: 8px 12px;
+    margin: 0 5px;
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .quantity-control button:hover {
+    background-color: #ddd;
+  }
+  
+  .checkout-section {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .checkout-section button {
+    padding: 12px 20px;
+    background-color: #38312f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    width: 48%;
+  }
+  
+  .checkout-section button:hover {
+    background-color: #38312f;
+  }
+  
+  .remove-selected-section {
+    margin-top: 10px;
+    text-align: right;
+  }
+  
+  .remove-selected-section button {
+    padding: 8px 12px;
+    background-color: #38312f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+  }
+  
+  .remove-selected-section button:hover {
+    background-color: #d32f2f;
+  }
+  
+  /* 전체 선택 체크박스 */
+  .select-all {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  
+  .select-all input {
+    margin-right: 10px;
+  }
+  
+  .select-all span {
+    color: #555;
+  }
+  
+  .cart-item-details p {
+    font-size: 14px;
+    color: #777;
+  }

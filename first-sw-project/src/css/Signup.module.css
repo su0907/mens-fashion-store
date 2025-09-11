@@ -1,0 +1,98 @@
+.signup-container {
+    width: 460px;
+    margin: 200px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+}
+
+.signup-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.signup-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    border-bottom: 1px solid #ddd;
+    padding: 8px 0;
+    position: relative; /* 아이디와 비밀번호 입력 가이드 텍스트 절대 위치 사용을 위해 추가 */
+}
+
+.form-row label {
+    width: 100px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: left;
+}
+
+.form-row input,
+.form-row select {
+    width: 150px;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-row span {
+    font-size: 12px;
+    color: #888;
+    position: relative; /* 가이드 텍스트를 절대 위치로 */
+    margin-left: 10px; /* 오른쪽에 배치 */
+    top: 0; /* 수직 가운데 정렬 */
+    ;
+    
+    white-space: nowrap; /* 줄바꿈 방지 */
+}
+
+.id-check-button {
+    margin-left: 10px;
+    padding: 6px 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.id-check-button:hover {
+    background-color: #0056b3;
+}
+
+.phone-inputs {
+    display:contents;
+    gap: 10px;
+    width: 100%;
+}
+
+.phone-inputs select,
+.phone-inputs input {
+    width: 80px;
+    margin-right: 10px;
+}
+
+.signup-submit-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.signup-submit-button:hover {
+    background-color: #555;
+}

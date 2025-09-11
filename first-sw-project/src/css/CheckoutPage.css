@@ -1,0 +1,102 @@
+.checkout-page {
+    padding: 20px;
+  }
+  
+  h2, h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  /* 주문 내역 섹션 */
+  .order-summary {
+    padding: 20px;
+  }
+  
+  .order-table {
+    width: 100%;
+    border-collapse: collapse; /* 셀 간 경계가 겹치도록 설정 */
+  }
+  
+  .order-table th,
+  .order-table td {
+    border: 1px solid #ddd; /* 셀 경계선 실선 적용 */
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .product-image {
+    width: 100px;
+    height: auto;
+  }
+  
+  /* 배송 정보 섹션 */
+  .shipping-info {
+    padding: 20px;
+    margin-top: 30px;
+  }
+  
+  .shipping-info-table {
+    width: 100%;
+    border-collapse: collapse; /* 셀 간 경계가 겹치도록 설정 */
+  }
+  
+  .shipping-info-table td {
+    padding: 10px;
+    border: 1px solid #ddd; /* 셀 경계선 실선 적용 */
+  }
+  
+  .shipping-info-table label {
+    font-weight: bold;
+    display: block;
+  }
+  
+  .shipping-info input {
+    width: 80%; /* 가로 길이를 80%로 설정 */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 5px 0; /* 위, 아래 여백 추가 */
+  }
+  
+  .shipping-info-table textarea {
+    width: 80%; /* 가로 길이를 80%로 설정 */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: 100px; /* 텍스트 영역의 높이 설정 */
+    resize: vertical; /* 세로로 크기 조정 가능 */
+    margin: 5px 0; /* 위, 아래 여백 추가 */
+  }
+  
+  /* 결제 수단 섹션 */
+  .payment-info {
+    padding: 20px;
+    margin-top: 30px;
+  }
+  
+  .payment-info .total-amount {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  
+  .checkout-submit-button {
+    width: 100%;
+    padding: 15px;
+    color: white;
+    background-color: #333;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .checkout-submit-button:hover {
+    background-color: #5593ff;
+  }
+  
+  /* 상품 미리보기 이미지 숨기기 */
+  .product-preview {
+    display: none;
+  }
