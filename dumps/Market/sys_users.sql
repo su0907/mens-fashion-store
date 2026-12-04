@@ -44,7 +44,6 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` VALUES (8,'test','jj021204!@','1234@naver.com','테스트','010-1234-1234','2024-11-19 02:08:15'),(9,'test1','jj021204!@','test2@naver.com','테스트2','010-1234-1234','2024-11-19 03:39:38'),(10,'test2','jj021204!@','test3@naver.com','테스트3','010-1234-1234','2024-11-19 10:08:06'),(11,'taesik109','taesik109','taesik109@naver.com','강태우','010-8237-6774','2024-11-26 20:13:43'),(12,'아이아이','JJ021204!@','new@naver.com','김민수','010-1234-1234','2024-11-27 02:39:39'),(13,'test5','jj021204!@','1234@naver.co','김민수','010-1234-1234','2024-11-27 02:45:48'),(14,'su0907','jj021204!@','test@naver.com','김민수','010-1234-1234','2024-11-27 05:49:27'),(15,'newtest','jj021204!@','newtest@naver.com','김민수','010-2925-7292','2024-12-11 02:12:22'),(16,'test10','jj021204!@','test10@gmail.com','테스트10','010-1234-1234','2024-12-11 02:31:37');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
